@@ -11,7 +11,3 @@ def palindrome():
 palindrome_result = palindrome()
 print(palindrome_result)
 print('Thanks for using this little old palindrome checker!')
-
-
-# I love Azka <3
-# I love Azka <3

@@ -51,9 +51,6 @@ answer = calculator()
 print(answer)
 print('Thank you for using the calculator. Goodbye!')
 
-# I love Azka <3 
-# I love Azka <3    
-# I love Azka <3
 
 
 
